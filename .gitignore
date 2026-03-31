@@ -1,0 +1,5 @@
+ai-lsp
+main
+test_lsp
+*.exe
+*.test
