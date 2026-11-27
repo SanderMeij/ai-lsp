@@ -67,7 +67,7 @@ func (s *server) mistralFIM(prompt, suffix string, seed int) (string, error) {
 		return "", err
 	}
 
-	req, err := http.NewRequest("POST", "https://api.mistral.ai/v1/fim/completions", bytes.NewBuffer(data))
+	req, err := http.NewRequest("POST", "https://codestral.mistral.ai/v1/fim/completions", bytes.NewBuffer(data))
 	if err != nil {
 		return "", err
 	}
